@@ -138,4 +138,48 @@ pip install -r requirements.txt
 
 ### Step 4: Add required files
 
-Place the original dataset
+Place the original dataset in the `dataset/` folder and your trained model at:
+
+```text
+models/anemia_mobilenetv2.keras
+```
+
+### Step 5: Run the Streamlit application
+
+```bash
+streamlit run app.py
+```
+
+## 📊 Model Results
+
+The initial 10-epoch training run achieved:
+
+- Training accuracy: 97.66%
+- Validation accuracy: 95%
+
+These are training-run observations, not independent proof of clinical performance. Add your final test accuracy, precision, recall and F1-score after evaluation.
+
+## 🔮 Future Improvements
+
+- Increase dataset size and diversity.
+- Apply stratified data splitting and cross-validation.
+- Experiment with additional CNN architectures.
+- Improve model generalization.
+- Add more comprehensive evaluation.
+- Explore explainable AI techniques such as Grad-CAM.
+
+## ⚠️ Disclaimer
+
+This project is developed for educational and research purposes only. It is not clinically validated and must not be used to diagnose anemia or make medical decisions.
+
+## 👨‍💻 Author
+
+**Omkar Shelke**
+
+Data Science Graduate | Python | SQL | Power BI | Machine Learning
+
+- GitHub: [omkar-shelke](https://github.com/omkar-shelke)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
